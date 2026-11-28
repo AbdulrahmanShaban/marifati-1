@@ -116,3 +116,25 @@ h2.s{margin:34px 0 4px;font-size:24px}p.l{margin:0 0 14px;color:var(--muted);fon
 .selected-text-actions .selected-speak{background:var(--green);color:#fff;border-color:var(--green)}
 .selected-text-label{font-size:12px;color:var(--muted);font-weight:700}
 @media(max-width:600px){.selected-text-actions{inset-inline:8px;bottom:calc(8px + env(safe-area-inset-bottom));gap:6px;padding:9px}.selected-text-label{width:100%;text-align:center}.selected-text-actions button{padding:9px 10px}}
+
+
+/* تجربة لعبة معرفتي على الكمبيوتر واللابتوب */
+@media (min-width: 900px){
+  body:has(#game) .wrap{width:min(1480px,96%);padding:30px 0 70px}
+  #game{width:100%;max-width:1440px;margin-inline:auto}
+  #game .q{padding:clamp(26px,3vw,42px);border-radius:26px}
+  #game .q h2{font-size:clamp(22px,2vw,30px);max-width:1200px;margin:10px 0 24px}
+  #game .opts:not(.tf){grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+  #game .opt{min-height:64px;padding:16px 22px;font-size:17px}
+  #game .mt{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px 28px}
+  #game .mt .opt{min-height:58px}
+  #game .hud{padding:15px 22px;font-size:16px}
+  #game .bar{height:10px;margin-bottom:22px}
+  #game .res{padding:42px 36px}
+  #game .res h2{font-size:30px}
+}
+@media (min-width: 1300px){
+  body:has(#game) .wrap{width:min(1560px,95%)}
+  #game .q{padding:44px 54px}
+  #game .opt{font-size:18px;min-height:70px}
+}
